@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dist_packages/
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+.cache/
+
+# SQLite
+*.db
+*.sqlite3
+*.db-journal

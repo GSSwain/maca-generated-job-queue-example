@@ -1,0 +1,9 @@
+# Todo Progress for task: build-a-small-python-jo-6c6059 (coder)
+
+- [x] T1: Project Scaffolding [SIMPLE] (depends: none)
+- [x] T2: Exception and Model Definitions [SIMPLE] (depends: T1)
+- [x] T3: Token Bucket Limiter [SIMPLE] (depends: T2)
+- [x] T4: Database Persistence Layer [MEDIUM] (depends: T2)
+- [x] T5: Job Manager Core Logic [MEDIUM] (depends: T3, T4)
+- [x] T6: Worker Engine [MEDIUM] (depends: T5)
+- [x] T7: Package Initialization [SIMPLE] (depends: T1)

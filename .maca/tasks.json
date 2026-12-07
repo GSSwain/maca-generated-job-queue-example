@@ -1,0 +1,187 @@
+[
+  {
+    "task_id": "87db16eb7e1e",
+    "task_name": "build-a-small-python-jo-6c6059",
+    "task_description": "Build a small Python job queue library that persists jobs in SQLite and enforces a token-bucket rate limit before processing jobs, with retry tracking when jobs fail and automated tests covering everything.",
+    "repo_path": "/tmp/maca-live-qa-exit-58-12b-v4/job_queue",
+    "complexity": "COMPLEX",
+    "model_override": "gemma",
+    "bootstrap_config": null,
+    "status": "completed",
+    "stage": "completed",
+    "plan_file": ".maca/build-a-small-python-jo-6c6059/plan.md",
+    "spec_file": ".maca/build-a-small-python-jo-6c6059/spec.md",
+    "generated_files": [
+      ".python-version",
+      ".gitignore",
+      "pyproject.toml",
+      "README.md",
+      "src/job_queue/exceptions.py",
+      "src/job_queue/models.py",
+      "src/job_queue/limiter.py",
+      "src/job_queue/manager.py",
+      "src/job_queue/worker.py",
+      "src/job_queue/__init__.py",
+      "tests/test_limiter.py",
+      "tests/test_manager.py",
+      "tests/test_models.py",
+      "tests/test_worker.py"
+    ],
+    "created_at": "2026-12-06T22:26:52Z",
+    "updated_at": "2026-12-06T23:04:13Z",
+    "updated_at_ts": 1796598253.0873349,
+    "subtask_executions": [
+      {
+        "id": "T1",
+        "title": "Project Scaffolding",
+        "complexity": "SIMPLE",
+        "depends_on": [],
+        "target_files": [
+          ".python-version",
+          ".gitignore",
+          "pyproject.toml",
+          "README.md"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          ".gitignore",
+          ".python-version",
+          "README.md",
+          "pyproject.toml"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T2",
+        "title": "Exception and Model Definitions",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T1"
+        ],
+        "target_files": [
+          "src/job_queue/exceptions.py",
+          "src/job_queue/models.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/job_queue/exceptions.py",
+          "src/job_queue/models.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T3",
+        "title": "Token Bucket Limiter",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T2"
+        ],
+        "target_files": [
+          "src/job_queue/limiter.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/job_queue/limiter.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T4",
+        "title": "Database Persistence Layer",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T2"
+        ],
+        "target_files": [
+          "src/job_queue/manager.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/job_queue/manager.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T5",
+        "title": "Job Manager Core Logic",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T3",
+          "T4"
+        ],
+        "target_files": [
+          "src/job_queue/manager.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/job_queue/manager.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T6",
+        "title": "Worker Engine",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T5"
+        ],
+        "target_files": [
+          "src/job_queue/worker.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/job_queue/__init__.py",
+          "src/job_queue/worker.py"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T7",
+        "title": "Package Initialization",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T1"
+        ],
+        "target_files": [
+          "src/job_queue/__init__.py"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/job_queue/__init__.py"
+        ],
+        "error": ""
+      }
+    ],
+    "qa_report": {
+      "passed": true,
+      "compiled": true,
+      "built": true,
+      "tests_passed": true,
+      "compile_command": "/Users/gsswain/ai-code/code/multi-agent-coding-assistant/.venv/bin/python -m py_compile (10 files)",
+      "build_command": "tomllib.loads(pyproject.toml)",
+      "test_command": "/Users/gsswain/ai-code/code/multi-agent-coding-assistant/.venv/bin/python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests_run": 22,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timed_out": false,
+      "duration_seconds": 1.175,
+      "summary": "All 22 test(s) passed (skipped=0)."
+    }
+  }
+]
